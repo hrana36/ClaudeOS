@@ -1,0 +1,5 @@
+# requirements.txt
+
+# Core dependencies for tooling (optional)
+markdownlint-cli2>=0.6.0
+# Add any runtime dependencies for skill helpers here

@@ -1,0 +1,27 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+*.dist-info/
+
+# Virtual environment
+env/
+.venv/
+
+# IDE & editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Build artifacts
+build/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
