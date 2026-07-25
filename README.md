@@ -2,9 +2,14 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-ClaudeOS is a comprehensive, production-ready open‑source toolkit bundling **29 Claude Skills**, domain knowledge graphs, document templates, and build automation.
+ClaudeOS is a comprehensive, production-ready open‑source toolkit bundling **32 Claude Skills**, domain knowledge graphs, document templates, and build automation.
 
 ## Included Skills
+
+### 🌐 Portfolio & Web Utility Engineering (toolbox-ten-omega.vercel.app Aligned)
+- **`network-secops-engineer`**: pfSense/OPNsense firewall rules, VLAN segmentation, Snort/Suricata IDS/IPS tuning, and packet capture (.pcap) analysis.
+- **`web-utility-builder`**: Offline client-side web tools, `pdf-lib` manipulation, ATS text extraction (`pdfjs-dist`, `mammoth`), and text converters.
+- **`dns-ssl-inspector`**: SSL/TLS certificate chain auditing, cryptographic validity, and DNS lookup diagnostics (`A`, `MX`, `TXT`, `SPF`, `DKIM`, `DMARC`).
 
 ### 🏭 Enterprise IT Operations & Data Center (Gildan ITOC Aligned)
 - **`edi-as2-integration`**: ANSI X12 & EDIFACT standards (850, 856, 810), EDI mapping (TrustedLink), and AS2 communications (BizLink AS2).
@@ -53,7 +58,7 @@ ClaudeOS is a comprehensive, production-ready open‑source toolkit bundling **2
 See [INSTALL.md](INSTALL.md) for full setup and packaging instructions.
 
 ```powershell
-# Build ZIP packages for all 29 skills
+# Build ZIP packages for all 32 skills
 ./scripts/build_skill_zip.ps1
 ```
 
