@@ -2,11 +2,18 @@
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-ClaudeOS is a comprehensive, production-ready open‑source toolkit bundling **24 Claude Skills**, domain knowledge graphs, document templates, and build automation.
+ClaudeOS is a comprehensive, production-ready open‑source toolkit bundling **29 Claude Skills**, domain knowledge graphs, document templates, and build automation.
 
 ## Included Skills
 
-### 🖥️ IT Support, MSP & Cloud Systems (CV Aligned)
+### 🏭 Enterprise IT Operations & Data Center (Gildan ITOC Aligned)
+- **`edi-as2-integration`**: ANSI X12 & EDIFACT standards (850, 856, 810), EDI mapping (TrustedLink), and AS2 communications (BizLink AS2).
+- **`erp-jde-operations`**: JD Edwards EnterpriseOne (E1) & World operations, UBE batch jobs, job queues, and developer deployments.
+- **`it-ops-shift-logger`**: Operations Status Report (OSR) generation, shift handover logs, and incident escalation matrices.
+- **`batch-job-scheduler`**: Enterprise batch schedule monitoring, batch failure recovery, SLA tracking, and dependency mapping.
+- **`datacenter-facilities`**: Data center HVAC, UPS, generator load tests, VESDA fire suppression, and physical security access control.
+
+### 🖥️ IT Support, MSP & Cloud Systems
 - **`intune-administrator`**: Microsoft Intune configuration profiles, compliance policies, Windows Update rings, and Autopilot.
 - **`entra-id-governance`**: Entra ID (Azure AD) Conditional Access, PIM, RBAC, and MFA enforcement rules.
 - **`rmm-scripting`**: PowerShell automation for Datto RMM, NinjaRMM, ConnectWise, and endpoint remediation.
@@ -46,7 +53,7 @@ ClaudeOS is a comprehensive, production-ready open‑source toolkit bundling **2
 See [INSTALL.md](INSTALL.md) for full setup and packaging instructions.
 
 ```powershell
-# Build ZIP packages for all 24 skills
+# Build ZIP packages for all 29 skills
 ./scripts/build_skill_zip.ps1
 ```
 
